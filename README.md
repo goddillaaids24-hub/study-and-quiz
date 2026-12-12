@@ -147,3 +147,4 @@ git push -u origin main
 ```
 
 Never commit `.env`, API credentials, uploaded student documents, SQLite databases, or Chroma storage.
+# study-and-quiz
